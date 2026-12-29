@@ -1,0 +1,1558 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rise in ties Africa — Unity &amp; Hope</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #09090b;
+      --surface: #111114;
+      --surface-2: #16161a;
+      --border: rgba(255, 255, 255, 0.09);
+      --border-gold: rgba(234, 179, 8, 0.35);
+      --text: #f4f4f5;
+      --muted: #a1a1aa;
+      --gold: #eab308;
+      --gold-bright: #f59e0b;
+      --gold-soft: rgba(234, 179, 8, 0.14);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    .font-serif { font-family: 'Playfair Display', Georgia, serif; }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(9, 9, 11, 0.9);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-wrap {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--text);
+    }
+    .monogram {
+      width: 40px;
+      height: 40px;
+      border-radius: 999px;
+      border: 1px solid var(--border-gold);
+      background: rgba(234, 179, 8, 0.08);
+      color: var(--gold);
+      display: grid;
+      place-items: center;
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 18px;
+      font-weight: 600;
+    }
+    .brand-title { font-family: 'Playfair Display', Georgia, serif; font-size: 17px; font-weight: 600; line-height: 1.15; }
+    .brand-sub { font-size: 10px; letter-spacing: 0.22em; color: var(--gold); text-transform: uppercase; margin-top: 2px; }
+
+    nav.desktop-nav { display: none; gap: 24px; align-items: center; }
+    nav.desktop-nav a {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 14px;
+      transition: color 0.2s;
+    }
+    nav.desktop-nav a:hover { color: var(--text); }
+    .btn-gold-sm {
+      background: var(--gold);
+      color: #09090b !important;
+      font-weight: 600;
+      padding: 9px 16px;
+      border-radius: 999px;
+    }
+
+    .menu-btn {
+      width: 42px;
+      height: 42px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+    }
+    .mobile-drawer {
+      display: none;
+      flex-direction: column;
+      padding: 12px 20px 20px;
+      border-top: 1px solid var(--border);
+      background: var(--bg);
+      gap: 6px;
+    }
+    .mobile-drawer.open { display: flex; }
+    .mobile-drawer a {
+      color: var(--text);
+      text-decoration: none;
+      padding: 10px 4px;
+      border-bottom: 1px solid rgba(255,255,255,0.05);
+      font-size: 15px;
+    }
+
+    .container { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+    section { padding: 72px 0; border-bottom: 1px solid rgba(255,255,255,0.05); }
+
+    .hero {
+      position: relative;
+      padding: 84px 0 64px;
+      text-align: center;
+      background:
+        radial-gradient(circle at 50% 10%, rgba(234, 179, 8, 0.14), transparent 55%),
+        linear-gradient(180deg, rgba(9,9,11,0.72) 0%, rgba(9,9,11,0.96) 100%),
+        url("1000010190.jpg") center/cover no-repeat;
+    }
+    .pill {
+      display: inline-block;
+      font-size: 11px;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--gold);
+      border: 1px solid var(--border-gold);
+      background: rgba(234, 179, 8, 0.08);
+      padding: 7px 16px;
+      border-radius: 999px;
+      margin-bottom: 22px;
+    }
+    h1 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: clamp(36px, 7vw, 60px);
+      line-height: 1.12;
+      font-weight: 600;
+      max-width: 820px;
+      margin: 0 auto 20px;
+    }
+    h1 span { color: var(--gold); }
+    .hero p {
+      max-width: 640px;
+      margin: 0 auto 30px;
+      color: #d4d4d8;
+      font-size: 16px;
+    }
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      margin-bottom: 44px;
+    }
+    .btn-primary {
+      background: var(--gold);
+      color: #09090b;
+      border: none;
+      border-radius: 999px;
+      padding: 14px 28px;
+      font-size: 15px;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+    }
+    .btn-secondary {
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 14px 26px;
+      font-size: 15px;
+      font-weight: 500;
+      cursor: pointer;
+      text-decoration: none;
+    }
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      max-width: 780px;
+      margin: 0 auto;
+    }
+    .stat {
+      background: rgba(17, 17, 20, 0.9);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px 12px;
+    }
+    .stat-num { font-family: 'Playfair Display', Georgia, serif; font-size: 28px; color: var(--gold); font-weight: 600; }
+    .stat-label { font-size: 12px; color: var(--muted); margin-top: 4px; }
+
+    .eyebrow { font-size: 12px; letter-spacing: 0.22em; text-transform: uppercase; color: var(--gold); margin-bottom: 10px; }
+    h2 { font-family: 'Playfair Display', Georgia, serif; font-size: clamp(28px, 5vw, 42px); line-height: 1.18; margin-bottom: 14px; }
+    .lead { color: var(--muted); max-width: 680px; font-size: 16px; }
+
+    .about-grid { display: grid; grid-template-columns: 1fr; gap: 28px; margin-top: 28px; }
+    .pillars { display: grid; gap: 14px; }
+    .pillar {
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 18px;
+    }
+    .pillar-num {
+      min-width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: var(--gold-soft);
+      border: 1px solid var(--border-gold);
+      color: var(--gold);
+      display: grid;
+      place-items: center;
+      font-weight: 700;
+      font-size: 14px;
+    }
+
+    .donate-grid { display: grid; grid-template-columns: 1fr; gap: 24px; margin-top: 32px; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 24px;
+    }
+    .toggle-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      background: var(--bg);
+      padding: 4px;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+      margin-bottom: 18px;
+    }
+    .toggle-btn {
+      padding: 10px;
+      border: none;
+      border-radius: 11px;
+      background: transparent;
+      color: var(--muted);
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .toggle-btn.active { background: var(--gold); color: #09090b; }
+
+    .amounts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 16px; }
+    .amt-btn {
+      padding: 13px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text);
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .amt-btn.active { border-color: var(--gold); background: var(--gold-soft); color: var(--gold); }
+
+    label { display: block; font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--muted); margin-bottom: 7px; }
+    input, textarea {
+      width: 100%;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 14px;
+      color: var(--text);
+      font-family: inherit;
+      font-size: 15px;
+      margin-bottom: 14px;
+    }
+    input:focus, textarea:focus { outline: none; border-color: var(--gold); }
+
+    .channel-list { display: grid; gap: 12px; }
+    .channel {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 16px;
+    }
+    .channel-top { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 6px; }
+    .channel-label { font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--gold); font-weight: 600; }
+    .copy-btn {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      color: var(--text);
+      border-radius: 8px;
+      padding: 5px 10px;
+      font-size: 12px;
+      cursor: pointer;
+    }
+    .note-box {
+      margin-top: 14px;
+      font-size: 13px;
+      color: var(--muted);
+      background: rgba(255,255,255,0.02);
+      border: 1px dashed var(--border);
+      border-radius: 12px;
+      padding: 12px;
+    }
+
+    .filters { display: flex; flex-wrap: wrap; gap: 10px; margin: 22px 0; }
+    .filter-btn {
+      padding: 9px 18px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--muted);
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .filter-btn.active { background: var(--gold); color: #09090b; border-color: var(--gold); }
+
+    .gallery-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+    .photo-card {
+      position: relative;
+      border-radius: 18px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      aspect-ratio: 4 / 5;
+      cursor: pointer;
+    }
+    .photo-card img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.35s ease; }
+    .photo-card:hover img { transform: scale(1.04); }
+    .photo-caption {
+      position: absolute;
+      inset: auto 0 0 0;
+      padding: 28px 16px 16px;
+      background: linear-gradient(transparent, rgba(9,9,11,0.92));
+    }
+    .photo-caption small { color: var(--gold); text-transform: uppercase; letter-spacing: 0.14em; font-size: 10px; display: block; }
+
+    .contact-grid { display: grid; grid-template-columns: 1fr; gap: 22px; margin-top: 28px; }
+    .info-stack { display: grid; gap: 12px; margin-bottom: 16px; }
+    .info-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 16px 18px;
+    }
+    .info-box a { color: var(--text); text-decoration: none; }
+
+    footer {
+      padding: 32px 20px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.78);
+      display: none;
+      place-items: center;
+      padding: 20px;
+      z-index: 60;
+    }
+    .modal-backdrop.open { display: grid; }
+    .modal {
+      width: 100%;
+      max-width: 460px;
+      background: var(--surface);
+      border: 1px solid var(--border-gold);
+      border-radius: 22px;
+      padding: 24px;
+      position: relative;
+    }
+    .close-x {
+      position: absolute;
+      top: 14px;
+      right: 14px;
+      width: 34px;
+      height: 34px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      cursor: pointer;
+    }
+    .lightbox-img { max-width: 92vw; max-height: 82vh; border-radius: 16px; border: 1px solid var(--border); }
+
+    @media (min-width: 768px) {
+      nav.desktop-nav { display: flex; }
+      .menu-btn { display: none; }
+      .about-grid { grid-template-columns: 1fr 1.15fr; align-items: start; }
+      .donate-grid { grid-template-columns: 1.05fr 0.95fr; align-items: start; }
+      .contact-grid { grid-template-columns: 0.9fr 1.1fr; align-items: start; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav-wrap">
+      <a href="#home" class="brand">
+        <div class="monogram">R</div>
+        <div>
+          <div class="brand-title">Rise in ties Africa</div>
+          <div class="brand-sub">Unity &amp; Hope</div>
+        </div>
+      </a>
+      <nav class="desktop-nav">
+        <a href="#about">About</a>
+        <a href="#donate">Donations</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+        <a href="#donate" class="btn-gold-sm">Support a Child</a>
+      </nav>
+      <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">&#9776;</button>
+    </div>
+    <div class="mobile-drawer" id="mobileDrawer">
+      <a href="#about">About</a>
+      <a href="#donate">Donations</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+      <a href="#donate">Support a Child</a>
+    </div>
+  </header>
+
+  <section class="hero" id="home">
+    <div class="container">
+      <div class="pill">Community Charity Initiative</div>
+      <h1>Rising Together to <span>Lift Every Child</span> Across Africa</h1>
+      <p>
+        Rise in ties Africa connects compassionate supporters with children and families across Uganda and beyond—providing education support, meals, mentorship, and lasting dignity.
+      </p>
+      <div class="cta-row">
+        <a href="#donate" class="btn-primary">Support a Child</a>
+        <a href="#gallery" class="btn-secondary">Explore Gallery</a>
+      </div>
+      <div class="stats">
+        <div class="stat">
+          <div class="stat-num">140+</div>
+          <div class="stat-label">Children Reached</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">24+</div>
+          <div class="stat-label">Community Drives</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">100%</div>
+          <div class="stat-label">Field Focus</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div>
+          <div class="eyebrow">About Us</div>
+          <h2>Stronger Ties, Shared Progress</h2>
+          <p class="lead" style="margin-bottom: 14px;">
+            Founded to turn everyday solidarity into practical care, Rise in ties Africa works directly at the grassroots level. We partner with local volunteers, guardians, and educators to keep vulnerable youth nourished, clothed, and in school.
+          </p>
+          <p class="lead">
+            Every contribution—whether a school kit, a warm meal, or a recurring sponsorship—strengthens the ties that help communities thrive on their own terms.
+          </p>
+        </div>
+        <div class="pillars">
+          <div class="pillar">
+            <div class="pillar-num">01</div>
+            <div>
+              <h3>Education &amp; Supplies</h3>
+              <p class="lead" style="font-size: 14px;">Tuition assistance, uniforms, notebooks, shoes, and learning materials for children at risk of dropping out.</p>
+            </div>
+          </div>
+          <div class="pillar">
+            <div class="pillar-num">02</div>
+            <div>
+              <h3>Nutrition &amp; Care</h3>
+              <p class="lead" style="font-size: 14px;">Community meal drives, clean water support, and basic health outreach.</p>
+            </div>
+          </div>
+          <div class="pillar">
+            <div class="pillar-num">03</div>
+            <div>
+              <h3>Youth Mentorship</h3>
+              <p class="lead" style="font-size: 14px;">Guidance, life skills, and community events that build confidence.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="donate">
+    <div class="container">
+      <div class="eyebrow">Donations</div>
+      <h2>Make a Direct Impact</h2>
+      <p class="lead">
+        Choose a frequency and amount below to prepare your pledge, or use our direct community transfer details.
+      </p>
+
+      <div class="donate-grid">
+        <div class="card">
+          <div class="toggle-row">
+            <button type="button" class="toggle-btn active" id="oneTimeBtn">One-Time</button>
+            <button type="button" class="toggle-btn" id="monthlyBtn">Monthly</button>
+          </div>
+
+          <div class="amounts" id="amountButtons">
+            <button type="button" class="amt-btn" data-amt="15">$15</button>
+            <button type="button" class="amt-btn active" data-amt="25">$25</button>
+            <button type="button" class="amt-btn" data-amt="50">$50</button>
+            <button type="button" class="amt-btn" data-amt="100">$100</button>
+            <button type="button" class="amt-btn" data-amt="250" style="grid-column: span 2;">$250</button>
+          </div>
+
+          <label for="customAmount">Custom Amount (USD)</label>
+          <input type="number" id="customAmount" min="1" value="25" />
+
+          <button type="button" class="btn-primary" id="pledgeBtn" style="width: 100%;">
+            Continue Pledge ($25 One-Time)
+          </button>
+        </div>
+
+        <div class="card">
+          <h3 class="font-serif" style="font-size: 24px; margin-bottom: 14px;">Direct Transfer Channels</h3>
+          <div class="channel-list">
+            <div class="channel">
+              <div class="channel-top">
+                <span class="channel-label">Mobile Money (Uganda)</span>
+                <button type="button" class="copy-btn" data-copy="+256774788183">Copy</button>
+              </div>
+              <div>MTN MoMo: <strong>+256 774 788 183</strong> (Name: Rise in ties Africa)</div>
+            </div>
+
+            <div class="channel">
+              <div class="channel-top">
+                <span class="channel-label">Bank &amp; Wire Transfer</span>
+                <button type="button" class="copy-btn" data-copy="Rise in ties Africa — Account: [Add Account Number], SWIFT: [Add SWIFT]">Copy</button>
+              </div>
+              <div>Rise in ties Africa — Add bank name, account number &amp; SWIFT</div>
+            </div>
+
+            <div class="channel">
+              <div class="channel-top">
+                <span class="channel-label">In-Kind Support &amp; Photos</span>
+                <button type="button" class="copy-btn" data-copy="ssebiddeeric@gmail.com">Copy Email</button>
+              </div>
+              <div>
+                Books, shoes, clothing &amp; food parcels — Send receipts or item photos to
+                <a href="mailto:ssebiddeeric@gmail.com" style="color: var(--gold);">ssebiddeeric@gmail.com</a>
+              </div>
+            </div>
+          </div>
+          <div class="note-box">
+            Note: Connect a verified payment gateway or update bank/SWIFT details before collecting live public donations.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery">
+    <div class="container">
+      <div class="eyebrow">Gallery</div>
+      <h2>Moments From the Field</h2>
+      <div class="filters">
+        <button type="button" class="filter-btn active" data-filter="all">All</button>
+        <button type="button" class="filter-btn" data-filter="community">Community</button>
+        <button type="button" class="filter-btn" data-filter="outreach">Outreach</button>
+      </div>
+
+      <div class="gallery-grid" id="galleryGrid">
+        <div class="photo-card" data-cat="community" data-caption="Community Gathering &amp; Youth — Uganda">
+          <img src="1000010871.jpg" alt="Rise in ties Africa youth and community gathering" onerror="this.src='https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=900&q=80'" />
+          <div class="photo-caption">
+            <small>Community</small>
+            <strong>Youth &amp; Mentorship Circle</strong>
+          </div>
+        </div>
+
+        <div class="photo-card" data-cat="outreach" data-caption="Community Meal Drive &amp; Fellowship">
+          <img src="1000009286.jpg" alt="Volunteers and youth sharing a community meal" onerror="this.src='https://images.unsplash.com/photo-1593113598332-cd288d649433?auto=format&fit=crop&w=900&q=80'" />
+          <div class="photo-caption">
+            <small>Outreach</small>
+            <strong>Nutrition &amp; Meal Drive</strong>
+          </div>
+        </div>
+
+        <div class="photo-card" data-cat="community" data-caption="Hills &amp; Sunrise — Uganda Field Network">
+          <img src="1000010190.jpg" alt="Sunrise over misty hills in Uganda" onerror="this.src='https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=80'" />
+          <div class="photo-caption">
+            <small>Community</small>
+            <strong>Mafubira &amp; Regional Roots</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <div class="eyebrow">Contact Us</div>
+      <h2>Get in Touch</h2>
+      <p class="lead">
+        Have questions about sponsorships, volunteering, or partnership drives? Send a message and our team will respond.
+      </p>
+
+      <div class="contact-grid">
+        <div class="info-stack">
+          <div class="info-box">
+            <div class="channel-label">Location</div>
+            <div>Mafubira / Uganda &amp; Pan-African Network</div>
+          </div>
+          <div class="info-box">
+            <div class="channel-label">Mobile Money &amp; WhatsApp</div>
+            <div><a href="tel:+256774788183">+256 774 788 183</a></div>
+          </div>
+          <div class="info-box">
+            <div class="channel-label">Email &amp; Photo Receipts</div>
+            <div><a href="mailto:ssebiddeeric@gmail.com">ssebiddeeric@gmail.com</a></div>
+          </div>
+        </div>
+
+        <form class="card" id="contactForm">
+          <label for="senderName">Your Name</label>
+          <input type="text" id="senderName" placeholder="Full name" required />
+
+          <label for="senderContact">Email or WhatsApp</label>
+          <input type="text" id="senderContact" placeholder="you@example.com or +256..." required />
+
+          <label for="senderMsg">Message</label>
+          <textarea id="senderMsg" rows="4" placeholder="Share how you would like to help or attach details..." required></textarea>
+
+          <button type="submit" class="btn-primary" style="width: 100%;">Send via Email</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    Rise in ties Africa &bull; Unity &amp; Hope &bull; +256 774 788 183 &bull; ssebiddeeric@gmail.com
+  </footer>
+
+  <div class="modal-backdrop" id="pledgeModal" aria-hidden="true">
+    <div class="modal">
+      <button type="button" class="close-x" id="closeModal" aria-label="Close">&times;</button>
+      <div class="eyebrow">Pledge Summary</div>
+      <h3 class="font-serif" id="modalTitle" style="font-size: 26px; margin-bottom: 10px;">$25 One-Time Pledge</h3>
+      <p class="lead" style="font-size: 14px; margin-bottom: 16px;">
+        Complete your transfer using MTN MoMo (<strong>+256 774 788 183</strong>) or send your transfer receipt/photos to <strong>ssebiddeeric@gmail.com</strong>.
+      </p>
+      <a id="receiptMailLink" href="mailto:ssebiddeeric@gmail.com" class="btn-primary" style="display: block; text-align: center;">
+        Email Pledge Receipt
+      </a>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="lightbox" aria-hidden="true">
+    <div style="text-align: center; position: relative;">
+      <button type="button" class="close-x" id="closeLightbox" style="top: -44px; right: 0;" aria-label="Close">&times;</button>
+      <img id="lightboxImg" class="lightbox-img" src="" alt="" />
+      <p id="lightboxCaption" style="margin-top: 10px; color: var(--text); font-size: 14px;"></p>
+    </div>
+  </div>
+
+  <script>
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileDrawer = document.getElementById('mobileDrawer');
+    menuBtn.addEventListener('click', () => mobileDrawer.classList.toggle('open'));
+    mobileDrawer.querySelectorAll('a').forEach((a) =>
+      a.addEventListener('click', () => mobileDrawer.classList.remove('open'))
+    );
+
+    let frequency = 'One-Time';
+    let amount = 25;
+    const oneTimeBtn = document.getElementById('oneTimeBtn');
+    const monthlyBtn = document.getElementById('monthlyBtn');
+    const customAmount = document.getElementById('customAmount');
+    const pledgeBtn = document.getElementById('pledgeBtn');
+    const amtButtons = document.querySelectorAll('.amt-btn');
+
+    function syncPledgeUI() {
+      pledgeBtn.textContent = `Continue Pledge ($${amount} ${frequency})`;
+      amtButtons.forEach((b) => b.classList.toggle('active', Number(b.dataset.amt) === amount));
+    }
+
+    oneTimeBtn.addEventListener('click', () => {
+      frequency = 'One-Time';
+      oneTimeBtn.classList.add('active');
+      monthlyBtn.classList.remove('active');
+      syncPledgeUI();
+    });
+    monthlyBtn.addEventListener('click', () => {
+      frequency = 'Monthly';
+      monthlyBtn.classList.add('active');
+      oneTimeBtn.classList.remove('active');
+      syncPledgeUI();
+    });
+    amtButtons.forEach((b) =>
+      b.addEventListener('click', () => {
+        amount = Number(b.dataset.amt);
+        customAmount.value = amount;
+        syncPledgeUI();
+      })
+    );
+    customAmount.addEventListener('input', () => {
+      const val = Math.max(1, Number(customAmount.value) || 1);
+      amount = val;
+      syncPledgeUI();
+    });
+
+    const pledgeModal = document.getElementById('pledgeModal');
+    pledgeBtn.addEventListener('click', () => {
+      document.getElementById('modalTitle').textContent = `$${amount} ${frequency} Pledge`;
+      const subject = encodeURIComponent(`Rise in ties Africa Pledge - $${amount} ${frequency}`);
+      const body = encodeURIComponent(`Hello Eric,\n\nI am pledging $${amount} (${frequency}) for Rise in ties Africa.\nMoMo reference: +256 774 788 183\n`);
+      document.getElementById('receiptMailLink').href = `mailto:ssebiddeeric@gmail.com?subject=${subject}&body=${body}`;
+      pledgeModal.classList.add('open');
+    });
+    document.getElementById('closeModal').addEventListener('click', () => pledgeModal.classList.remove('open'));
+    pledgeModal.addEventListener('click', (e) => { if (e.target === pledgeModal) pledgeModal.classList.remove('open'); });
+
+    document.querySelectorAll('.copy-btn').forEach((btn) => {
+      btn.addEventListener('click', async () => {
+        const text = btn.dataset.copy;
+        try { await navigator.clipboard.writeText(text); } catch (_) {}
+        const prev = btn.textContent;
+        btn.textContent = 'Copied';
+        setTimeout(() => (btn.textContent = prev), 1400);
+      });
+    });
+
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const photoCards = document.querySelectorAll('.photo-card');
+    filterBtns.forEach((btn) =>
+      btn.addEventListener('click', () => {
+        filterBtns.forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        const filter = btn.dataset.filter;
+        photoCards.forEach((card) => {
+          card.style.display = filter === 'all' || card.dataset.cat === filter ? '' : 'none';
+        });
+      })
+    );
+
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = document.getElementById('lightboxImg');
+    const lightboxCaption = document.getElementById('lightboxCaption');
+    photoCards.forEach((card) =>
+      card.addEventListener('click', () => {
+        const img = card.querySelector('img');
+        lightboxImg.src = img.currentSrc || img.src;
+        lightboxCaption.textContent = card.dataset.caption || '';
+        lightbox.classList.add('open');
+      })
+    );
+    document.getElementById('closeLightbox').addEventListener('click', () => lightbox.classList.remove('open'));
+    lightbox.addEventListener('click', (e) => { if (e.target === lightbox) lightbox.classList.remove('open'); });
+
+    document.getElementById('contactForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('senderName').value.trim();
+      const contact = document.getElementById('senderContact').value.trim();
+      const msg = document.getElementById('senderMsg').value.trim();
+      const subject = encodeURIComponent(`Rise in ties Africa Inquiry from ${name}`);
+      const body = encodeURIComponent(`Name: ${name}\nContact: ${contact}\n\n${msg}`);
+      window.location.href = `mailto:ssebiddeeric@gmail.com?subject=${subject}&body=${body}`;
+    });
+  </script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rise in ties Africa — Unity &amp; Hope</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #09090b;
+      --surface: #111114;
+      --surface-2: #16161a;
+      --border: rgba(255, 255, 255, 0.09);
+      --border-gold: rgba(234, 179, 8, 0.35);
+      --text: #f4f4f5;
+      --muted: #a1a1aa;
+      --gold: #eab308;
+      --gold-bright: #f59e0b;
+      --gold-soft: rgba(234, 179, 8, 0.14);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    .font-serif { font-family: 'Playfair Display', Georgia, serif; }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(9, 9, 11, 0.9);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-wrap {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--text);
+    }
+    .monogram {
+      width: 40px;
+      height: 40px;
+      border-radius: 999px;
+      border: 1px solid var(--border-gold);
+      background: rgba(234, 179, 8, 0.08);
+      color: var(--gold);
+      display: grid;
+      place-items: center;
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 18px;
+      font-weight: 600;
+    }
+    .brand-title { font-family: 'Playfair Display', Georgia, serif; font-size: 17px; font-weight: 600; line-height: 1.15; }
+    .brand-sub { font-size: 10px; letter-spacing: 0.22em; color: var(--gold); text-transform: uppercase; margin-top: 2px; }
+
+    nav.desktop-nav { display: none; gap: 24px; align-items: center; }
+    nav.desktop-nav a {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 14px;
+      transition: color 0.2s;
+    }
+    nav.desktop-nav a:hover { color: var(--text); }
+    .btn-gold-sm {
+      background: var(--gold);
+      color: #09090b !important;
+      font-weight: 600;
+      padding: 9px 16px;
+      border-radius: 999px;
+    }
+
+    .menu-btn {
+      width: 42px;
+      height: 42px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+    }
+    .mobile-drawer {
+      display: none;
+      flex-direction: column;
+      padding: 12px 20px 20px;
+      border-top: 1px solid var(--border);
+      background: var(--bg);
+      gap: 6px;
+    }
+    .mobile-drawer.open { display: flex; }
+    .mobile-drawer a {
+      color: var(--text);
+      text-decoration: none;
+      padding: 10px 4px;
+      border-bottom: 1px solid rgba(255,255,255,0.05);
+      font-size: 15px;
+    }
+
+    .container { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+    section { padding: 72px 0; border-bottom: 1px solid rgba(255,255,255,0.05); }
+
+    .hero {
+      position: relative;
+      padding: 84px 0 64px;
+      text-align: center;
+      background:
+        radial-gradient(circle at 50% 10%, rgba(234, 179, 8, 0.14), transparent 55%),
+        linear-gradient(180deg, rgba(9,9,11,0.72) 0%, rgba(9,9,11,0.96) 100%),
+        url("1000010190.jpg") center/cover no-repeat;
+    }
+    .pill {
+      display: inline-block;
+      font-size: 11px;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--gold);
+      border: 1px solid var(--border-gold);
+      background: rgba(234, 179, 8, 0.08);
+      padding: 7px 16px;
+      border-radius: 999px;
+      margin-bottom: 22px;
+    }
+    h1 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: clamp(36px, 7vw, 60px);
+      line-height: 1.12;
+      font-weight: 600;
+      max-width: 820px;
+      margin: 0 auto 20px;
+    }
+    h1 span { color: var(--gold); }
+    .hero p {
+      max-width: 640px;
+      margin: 0 auto 30px;
+      color: #d4d4d8;
+      font-size: 16px;
+    }
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      margin-bottom: 44px;
+    }
+    .btn-primary {
+      background: var(--gold);
+      color: #09090b;
+      border: none;
+      border-radius: 999px;
+      padding: 14px 28px;
+      font-size: 15px;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+    }
+    .btn-secondary {
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 14px 26px;
+      font-size: 15px;
+      font-weight: 500;
+      cursor: pointer;
+      text-decoration: none;
+    }
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      max-width: 780px;
+      margin: 0 auto;
+    }
+    .stat {
+      background: rgba(17, 17, 20, 0.9);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px 12px;
+    }
+    .stat-num { font-family: 'Playfair Display', Georgia, serif; font-size: 28px; color: var(--gold); font-weight: 600; }
+    .stat-label { font-size: 12px; color: var(--muted); margin-top: 4px; }
+
+    .eyebrow { font-size: 12px; letter-spacing: 0.22em; text-transform: uppercase; color: var(--gold); margin-bottom: 10px; }
+    h2 { font-family: 'Playfair Display', Georgia, serif; font-size: clamp(28px, 5vw, 42px); line-height: 1.18; margin-bottom: 14px; }
+    .lead { color: var(--muted); max-width: 680px; font-size: 16px; }
+
+    .about-grid { display: grid; grid-template-columns: 1fr; gap: 28px; margin-top: 28px; }
+    .pillars { display: grid; gap: 14px; }
+    .pillar {
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 18px;
+    }
+    .pillar-num {
+      min-width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: var(--gold-soft);
+      border: 1px solid var(--border-gold);
+      color: var(--gold);
+      display: grid;
+      place-items: center;
+      font-weight: 700;
+      font-size: 14px;
+    }
+
+    .donate-grid { display: grid; grid-template-columns: 1fr; gap: 24px; margin-top: 32px; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 24px;
+    }
+    .toggle-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      background: var(--bg);
+      padding: 4px;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+      margin-bottom: 18px;
+    }
+    .toggle-btn {
+      padding: 10px;
+      border: none;
+      border-radius: 11px;
+      background: transparent;
+      color: var(--muted);
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .toggle-btn.active { background: var(--gold); color: #09090b; }
+
+    .amounts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 16px; }
+    .amt-btn {
+      padding: 13px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text);
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .amt-btn.active { border-color: var(--gold); background: var(--gold-soft); color: var(--gold); }
+
+    label { display: block; font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--muted); margin-bottom: 7px; }
+    input, textarea {
+      width: 100%;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 14px;
+      color: var(--text);
+      font-family: inherit;
+      font-size: 15px;
+      margin-bottom: 14px;
+    }
+    input:focus, textarea:focus { outline: none; border-color: var(--gold); }
+
+    .channel-list { display: grid; gap: 12px; }
+    .channel {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 16px;
+    }
+    .channel-top { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 6px; }
+    .channel-label { font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--gold); font-weight: 600; }
+    .copy-btn {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      color: var(--text);
+      border-radius: 8px;
+      padding: 5px 10px;
+      font-size: 12px;
+      cursor: pointer;
+    }
+    .note-box {
+      margin-top: 14px;
+      font-size: 13px;
+      color: var(--muted);
+      background: rgba(255,255,255,0.02);
+      border: 1px dashed var(--border);
+      border-radius: 12px;
+      padding: 12px;
+    }
+
+    .filters { display: flex; flex-wrap: wrap; gap: 10px; margin: 22px 0; }
+    .filter-btn {
+      padding: 9px 18px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--muted);
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .filter-btn.active { background: var(--gold); color: #09090b; border-color: var(--gold); }
+
+    .gallery-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+    .photo-card {
+      position: relative;
+      border-radius: 18px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      aspect-ratio: 4 / 5;
+      cursor: pointer;
+    }
+    .photo-card img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.35s ease; }
+    .photo-card:hover img { transform: scale(1.04); }
+    .photo-caption {
+      position: absolute;
+      inset: auto 0 0 0;
+      padding: 28px 16px 16px;
+      background: linear-gradient(transparent, rgba(9,9,11,0.92));
+    }
+    .photo-caption small { color: var(--gold); text-transform: uppercase; letter-spacing: 0.14em; font-size: 10px; display: block; }
+
+    .contact-grid { display: grid; grid-template-columns: 1fr; gap: 22px; margin-top: 28px; }
+    .info-stack { display: grid; gap: 12px; margin-bottom: 16px; }
+    .info-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 16px 18px;
+    }
+    .info-box a { color: var(--text); text-decoration: none; }
+
+    footer {
+      padding: 32px 20px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.78);
+      display: none;
+      place-items: center;
+      padding: 20px;
+      z-index: 60;
+    }
+    .modal-backdrop.open { display: grid; }
+    .modal {
+      width: 100%;
+      max-width: 460px;
+      background: var(--surface);
+      border: 1px solid var(--border-gold);
+      border-radius: 22px;
+      padding: 24px;
+      position: relative;
+    }
+    .close-x {
+      position: absolute;
+      top: 14px;
+      right: 14px;
+      width: 34px;
+      height: 34px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      cursor: pointer;
+    }
+    .lightbox-img { max-width: 92vw; max-height: 82vh; border-radius: 16px; border: 1px solid var(--border); }
+
+    @media (min-width: 768px) {
+      nav.desktop-nav { display: flex; }
+      .menu-btn { display: none; }
+      .about-grid { grid-template-columns: 1fr 1.15fr; align-items: start; }
+      .donate-grid { grid-template-columns: 1.05fr 0.95fr; align-items: start; }
+      .contact-grid { grid-template-columns: 0.9fr 1.1fr; align-items: start; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav-wrap">
+      <a href="#home" class="brand">
+        <div class="monogram">R</div>
+        <div>
+          <div class="brand-title">Rise in ties Africa</div>
+          <div class="brand-sub">Unity &amp; Hope</div>
+        </div>
+      </a>
+      <nav class="desktop-nav">
+        <a href="#about">About</a>
+        <a href="#donate">Donations</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+        <a href="#donate" class="btn-gold-sm">Support a Child</a>
+      </nav>
+      <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">&#9776;</button>
+    </div>
+    <div class="mobile-drawer" id="mobileDrawer">
+      <a href="#about">About</a>
+      <a href="#donate">Donations</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+      <a href="#donate">Support a Child</a>
+    </div>
+  </header>
+
+  <section class="hero" id="home">
+    <div class="container">
+      <div class="pill">Community Charity Initiative</div>
+      <h1>Rising Together to <span>Lift Every Child</span> Across Africa</h1>
+      <p>
+        Rise in ties Africa connects compassionate supporters with children and families across Uganda and beyond—providing education support, meals, mentorship, and lasting dignity.
+      </p>
+      <div class="cta-row">
+        <a href="#donate" class="btn-primary">Support a Child</a>
+        <a href="#gallery" class="btn-secondary">Explore Gallery</a>
+      </div>
+      <div class="stats">
+        <div class="stat">
+          <div class="stat-num">140+</div>
+          <div class="stat-label">Children Reached</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">24+</div>
+          <div class="stat-label">Community Drives</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">100%</div>
+          <div class="stat-label">Field Focus</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div>
+          <div class="eyebrow">About Us</div>
+          <h2>Stronger Ties, Shared Progress</h2>
+          <p class="lead" style="margin-bottom: 14px;">
+            Founded to turn everyday solidarity into practical care, Rise in ties Africa works directly at the grassroots level. We partner with local volunteers, guardians, and educators to keep vulnerable youth nourished, clothed, and in school.
+          </p>
+          <p class="lead">
+            Every contribution—whether a school kit, a warm meal, or a recurring sponsorship—strengthens the ties that help communities thrive on their own terms.
+          </p>
+        </div>
+        <div class="pillars">
+          <div class="pillar">
+            <div class="pillar-num">01</div>
+            <div>
+              <h3>Education &amp; Supplies</h3>
+              <p class="lead" style="font-size: 14px;">Tuition assistance, uniforms, notebooks, shoes, and learning materials for children at risk of dropping out.</p>
+            </div>
+          </div>
+          <div class="pillar">
+            <div class="pillar-num">02</div>
+            <div>
+              <h3>Nutrition &amp; Care</h3>
+              <p class="lead" style="font-size: 14px;">Community meal drives, clean water support, and basic health outreach.</p>
+            </div>
+          </div>
+          <div class="pillar">
+            <div class="pillar-num">03</div>
+            <div>
+              <h3>Youth Mentorship</h3>
+              <p class="lead" style="font-size: 14px;">Guidance, life skills, and community events that build confidence.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="donate">
+    <div class="container">
+      <div class="eyebrow">Donations</div>
+      <h2>Make a Direct Impact</h2>
+      <p class="lead">
+        Choose a frequency and amount below to prepare your pledge, or use our direct community transfer details.
+      </p>
+
+      <div class="donate-grid">
+        <div class="card">
+          <div class="toggle-row">
+            <button type="button" class="toggle-btn active" id="oneTimeBtn">One-Time</button>
+            <button type="button" class="toggle-btn" id="monthlyBtn">Monthly</button>
+          </div>
+
+          <div class="amounts" id="amountButtons">
+            <button type="button" class="amt-btn" data-amt="15">$15</button>
+            <button type="button" class="amt-btn active" data-amt="25">$25</button>
+            <button type="button" class="amt-btn" data-amt="50">$50</button>
+            <button type="button" class="amt-btn" data-amt="100">$100</button>
+            <button type="button" class="amt-btn" data-amt="250" style="grid-column: span 2;">$250</button>
+          </div>
+
+          <label for="customAmount">Custom Amount (USD)</label>
+          <input type="number" id="customAmount" min="1" value="25" />
+
+          <button type="button" class="btn-primary" id="pledgeBtn" style="width: 100%;">
+            Continue Pledge ($25 One-Time)
+          </button>
+        </div>
+
+        <div class="card">
+          <h3 class="font-serif" style="font-size: 24px; margin-bottom: 14px;">Direct Transfer Channels</h3>
+          <div class="channel-list">
+            <div class="channel">
+              <div class="channel-top">
+                <span class="channel-label">Mobile Money (Uganda)</span>
+                <button type="button" class="copy-btn" data-copy="+256774788183">Copy</button>
+              </div>
+              <div>MTN MoMo: <strong>+256 774 788 183</strong> (Name: Rise in ties Africa)</div>
+            </div>
+
+            <div class="channel">
+              <div class="channel-top">
+                <span class="channel-label">Bank &amp; Wire Transfer</span>
+                <button type="button" class="copy-btn" data-copy="Rise in ties Africa — Account: [Add Account Number], SWIFT: [Add SWIFT]">Copy</button>
+              </div>
+              <div>Rise in ties Africa — Add bank name, account number &amp; SWIFT</div>
+            </div>
+
+            <div class="channel">
+              <div class="channel-top">
+                <span class="channel-label">In-Kind Support &amp; Photos</span>
+                <button type="button" class="copy-btn" data-copy="ssebiddeeric@gmail.com">Copy Email</button>
+              </div>
+              <div>
+                Books, shoes, clothing &amp; food parcels — Send receipts or item photos to
+                <a href="mailto:ssebiddeeric@gmail.com" style="color: var(--gold);">ssebiddeeric@gmail.com</a>
+              </div>
+            </div>
+          </div>
+          <div class="note-box">
+            Note: Connect a verified payment gateway or update bank/SWIFT details before collecting live public donations.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery">
+    <div class="container">
+      <div class="eyebrow">Gallery</div>
+      <h2>Moments From the Field</h2>
+      <div class="filters">
+        <button type="button" class="filter-btn active" data-filter="all">All</button>
+        <button type="button" class="filter-btn" data-filter="community">Community</button>
+        <button type="button" class="filter-btn" data-filter="outreach">Outreach</button>
+      </div>
+
+      <div class="gallery-grid" id="galleryGrid">
+        <div class="photo-card" data-cat="community" data-caption="Community Gathering &amp; Youth — Uganda">
+          <img src="1000010871.jpg" alt="Rise in ties Africa youth and community gathering" onerror="this.src='https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=900&q=80'" />
+          <div class="photo-caption">
+            <small>Community</small>
+            <strong>Youth &amp; Mentorship Circle</strong>
+          </div>
+        </div>
+
+        <div class="photo-card" data-cat="outreach" data-caption="Community Meal Drive &amp; Fellowship">
+          <img src="1000009286.jpg" alt="Volunteers and youth sharing a community meal" onerror="this.src='https://images.unsplash.com/photo-1593113598332-cd288d649433?auto=format&fit=crop&w=900&q=80'" />
+          <div class="photo-caption">
+            <small>Outreach</small>
+            <strong>Nutrition &amp; Meal Drive</strong>
+          </div>
+        </div>
+
+        <div class="photo-card" data-cat="community" data-caption="Hills &amp; Sunrise — Uganda Field Network">
+          <img src="1000010190.jpg" alt="Sunrise over misty hills in Uganda" onerror="this.src='https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=80'" />
+          <div class="photo-caption">
+            <small>Community</small>
+            <strong>Mafubira &amp; Regional Roots</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <div class="eyebrow">Contact Us</div>
+      <h2>Get in Touch</h2>
+      <p class="lead">
+        Have questions about sponsorships, volunteering, or partnership drives? Send a message and our team will respond.
+      </p>
+
+      <div class="contact-grid">
+        <div class="info-stack">
+          <div class="info-box">
+            <div class="channel-label">Location</div>
+            <div>Mafubira / Uganda &amp; Pan-African Network</div>
+          </div>
+          <div class="info-box">
+            <div class="channel-label">Mobile Money &amp; WhatsApp</div>
+            <div><a href="tel:+256774788183">+256 774 788 183</a></div>
+          </div>
+          <div class="info-box">
+            <div class="channel-label">Email &amp; Photo Receipts</div>
+            <div><a href="mailto:ssebiddeeric@gmail.com">ssebiddeeric@gmail.com</a></div>
+          </div>
+        </div>
+
+        <form class="card" id="contactForm">
+          <label for="senderName">Your Name</label>
+          <input type="text" id="senderName" placeholder="Full name" required />
+
+          <label for="senderContact">Email or WhatsApp</label>
+          <input type="text" id="senderContact" placeholder="you@example.com or +256..." required />
+
+          <label for="senderMsg">Message</label>
+          <textarea id="senderMsg" rows="4" placeholder="Share how you would like to help or attach details..." required></textarea>
+
+          <button type="submit" class="btn-primary" style="width: 100%;">Send via Email</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    Rise in ties Africa &bull; Unity &amp; Hope &bull; +256 774 788 183 &bull; ssebiddeeric@gmail.com
+  </footer>
+
+  <div class="modal-backdrop" id="pledgeModal" aria-hidden="true">
+    <div class="modal">
+      <button type="button" class="close-x" id="closeModal" aria-label="Close">&times;</button>
+      <div class="eyebrow">Pledge Summary</div>
+      <h3 class="font-serif" id="modalTitle" style="font-size: 26px; margin-bottom: 10px;">$25 One-Time Pledge</h3>
+      <p class="lead" style="font-size: 14px; margin-bottom: 16px;">
+        Complete your transfer using MTN MoMo (<strong>+256 774 788 183</strong>) or send your transfer receipt/photos to <strong>ssebiddeeric@gmail.com</strong>.
+      </p>
+      <a id="receiptMailLink" href="mailto:ssebiddeeric@gmail.com" class="btn-primary" style="display: block; text-align: center;">
+        Email Pledge Receipt
+      </a>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="lightbox" aria-hidden="true">
+    <div style="text-align: center; position: relative;">
+      <button type="button" class="close-x" id="closeLightbox" style="top: -44px; right: 0;" aria-label="Close">&times;</button>
+      <img id="lightboxImg" class="lightbox-img" src="" alt="" />
+      <p id="lightboxCaption" style="margin-top: 10px; color: var(--text); font-size: 14px;"></p>
+    </div>
+  </div>
+
+  <script>
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileDrawer = document.getElementById('mobileDrawer');
+    menuBtn.addEventListener('click', () => mobileDrawer.classList.toggle('open'));
+    mobileDrawer.querySelectorAll('a').forEach((a) =>
+      a.addEventListener('click', () => mobileDrawer.classList.remove('open'))
+    );
+
+    let frequency = 'One-Time';
+    let amount = 25;
+    const oneTimeBtn = document.getElementById('oneTimeBtn');
+    const monthlyBtn = document.getElementById('monthlyBtn');
+    const customAmount = document.getElementById('customAmount');
+    const pledgeBtn = document.getElementById('pledgeBtn');
+    const amtButtons = document.querySelectorAll('.amt-btn');
+
+    function syncPledgeUI() {
+      pledgeBtn.textContent = `Continue Pledge ($${amount} ${frequency})`;
+      amtButtons.forEach((b) => b.classList.toggle('active', Number(b.dataset.amt) === amount));
+    }
+
+    oneTimeBtn.addEventListener('click', () => {
+      frequency = 'One-Time';
+      oneTimeBtn.classList.add('active');
+      monthlyBtn.classList.remove('active');
+      syncPledgeUI();
+    });
+    monthlyBtn.addEventListener('click', () => {
+      frequency = 'Monthly';
+      monthlyBtn.classList.add('active');
+      oneTimeBtn.classList.remove('active');
+      syncPledgeUI();
+    });
+    amtButtons.forEach((b) =>
+      b.addEventListener('click', () => {
+        amount = Number(b.dataset.amt);
+        customAmount.value = amount;
+        syncPledgeUI();
+      })
+    );
+    customAmount.addEventListener('input', () => {
+      const val = Math.max(1, Number(customAmount.value) || 1);
+      amount = val;
+      syncPledgeUI();
+    });
+
+    const pledgeModal = document.getElementById('pledgeModal');
+    pledgeBtn.addEventListener('click', () => {
+      document.getElementById('modalTitle').textContent = `$${amount} ${frequency} Pledge`;
+      const subject = encodeURIComponent(`Rise in ties Africa Pledge - $${amount} ${frequency}`);
+      const body = encodeURIComponent(`Hello Eric,\n\nI am pledging $${amount} (${frequency}) for Rise in ties Africa.\nMoMo reference: +256 774 788 183\n`);
+      document.getElementById('receiptMailLink').href = `mailto:ssebiddeeric@gmail.com?subject=${subject}&body=${body}`;
+      pledgeModal.classList.add('open');
+    });
+    document.getElementById('closeModal').addEventListener('click', () => pledgeModal.classList.remove('open'));
+    pledgeModal.addEventListener('click', (e) => { if (e.target === pledgeModal) pledgeModal.classList.remove('open'); });
+
+    document.querySelectorAll('.copy-btn').forEach((btn) => {
+      btn.addEventListener('click', async () => {
+        const text = btn.dataset.copy;
+        try { await navigator.clipboard.writeText(text); } catch (_) {}
+        const prev = btn.textContent;
+        btn.textContent = 'Copied';
+        setTimeout(() => (btn.textContent = prev), 1400);
+      });
+    });
+
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const photoCards = document.querySelectorAll('.photo-card');
+    filterBtns.forEach((btn) =>
+      btn.addEventListener('click', () => {
+        filterBtns.forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        const filter = btn.dataset.filter;
+        photoCards.forEach((card) => {
+          card.style.display = filter === 'all' || card.dataset.cat === filter ? '' : 'none';
+        });
+      })
+    );
+
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = document.getElementById('lightboxImg');
+    const lightboxCaption = document.getElementById('lightboxCaption');
+    photoCards.forEach((card) =>
+      card.addEventListener('click', () => {
+        const img = card.querySelector('img');
+        lightboxImg.src = img.currentSrc || img.src;
+        lightboxCaption.textContent = card.dataset.caption || '';
+        lightbox.classList.add('open');
+      })
+    );
+    document.getElementById('closeLightbox').addEventListener('click', () => lightbox.classList.remove('open'));
+    lightbox.addEventListener('click', (e) => { if (e.target === lightbox) lightbox.classList.remove('open'); });
+
+    document.getElementById('contactForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('senderName').value.trim();
+      const contact = document.getElementById('senderContact').value.trim();
+      const msg = document.getElementById('senderMsg').value.trim();
+      const subject = encodeURIComponent(`Rise in ties Africa Inquiry from ${name}`);
+      const body = encodeURIComponent(`Name: ${name}\nContact: ${contact}\n\n${msg}`);
+      window.location.href = `mailto:ssebiddeeric@gmail.com?subject=${subject}&body=${body}`;
+    });
+  </script>
+</body>
+</html>
